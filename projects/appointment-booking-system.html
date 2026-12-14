@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luma Studio — Appointment Booking System — Chandru S M</title>
+
+
+
+<link href="../styles.css" rel="stylesheet"/>
+<meta content="Full-stack appointment scheduling platform — customer bookings, live time-slot availability, and an administrative dashboard." name="description"/></head>
+<body class="case-page"><a class="skip-link" href="#main-content">Skip to content</a>
+
+
+
+<nav aria-label="Main navigation" class="nav">
+<a aria-label="CSM — Home" class="logo" href="../index.html">CSM</a>
+<div class="nav-links">
+<a aria-current="location" class="active" href="../work.html">Work</a>
+<a href="../about.html">About</a>
+<a href="../services.html">Services</a>
+<a class="nav-cta" href="../contact.html">Let's talk</a>
+</div>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" type="button">
+<span aria-hidden="true"></span><span aria-hidden="true"></span>
+</button>
+</nav>
+<nav aria-label="Mobile navigation" class="mobile-menu" hidden="" id="mobile-menu">
+<a aria-current="location" href="../work.html">Work</a>
+<a href="../about.html">About</a>
+<a href="../services.html">Services</a>
+<a href="../contact.html">Contact</a>
+</nav>
+<main id="main-content" tabindex="-1">
+<header class="page-header">
+<a class="back-link" href="../work.html">← Back to work</a>
+<p class="section-label">Project 02</p>
+<h1>Luma Studio — Appointment Booking System</h1>
+<p>
+          Full-stack appointment scheduling platform — customer bookings, live
+          time-slot availability, and an administrative dashboard.
+        </p>
+</header>
+<div class="project-detail">
+<div class="hero-meta">
+<span><strong>Role</strong> Full-stack developer</span>
+<span><strong>Stack</strong> React, Vite, Tailwind CSS, React Router, Axios, Node.js, Express, MongoDB, Mongoose, JWT, bcryptjs</span>
+</div>
+<div class="tech-stack">
+<span>React</span><span>Vite</span><span>Tailwind CSS</span>
+<span>React Router</span><span>Axios</span><span>Node.js</span>
+<span>Express</span><span>MongoDB</span><span>Mongoose</span>
+<span>JWT</span><span>bcryptjs</span>
+</div>
+<div class="project-links">
+<a class="project-link" href="https://appointment-booking-system-six-mu.vercel.app/" rel="noopener noreferrer" target="_blank">Live demo ↗</a>
+<a class="project-link" href="https://github.com/chandrusm171-ux/Appointment-Booking-System.git" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+</div><div class="case-preview"><video aria-label="Luma Studio — Appointment Booking System project demonstration"  height="720" muted="" playsinline="" poster="../images/Luma_Studio-poster.webp" preload="auto" loop autoplay src="../images/Luma_Studio.mp4" width="1440"></video></div>
+<h2>Overview</h2>
+<p>
+          Luma Studio is an appointment scheduling platform for service-based
+          businesses. Customers can explore services, select an available date and
+          time, and submit booking requests. Administrators can manage bookings,
+          service listings, and business hours from a dedicated dashboard.
+        </p>
+<h2>What I built</h2>
+<ul>
+<li>
+            Responsive customer website with service listings and an appointment
+            booking form
+          </li>
+<li>
+            Live time-slot lookup based on service duration, business hours, breaks,
+            and existing bookings
+          </li>
+<li>
+            Server-side booking validation, unique booking references, and pending
+            booking status
+          </li>
+<li>
+            JWT-based admin login, protected dashboard routes, and session
+            verification
+          </li>
+<li>
+            Booking status management, dashboard summaries, and booking history
+          </li>
+<li>
+            Service creation, editing, deletion, and configurable weekly availability
+          </li>
+</ul>
+<h2>Technical approach</h2>
+<p>
+          The React frontend uses Tailwind CSS for responsive layouts, React Router
+          for navigation, and Axios to communicate with an Express REST API. MongoDB
+          and Mongoose store services, bookings, availability, and administrator
+          records. JWT and bcryptjs handle admin authentication and password hashing,
+          with Helmet, CORS restrictions, and rate limiting on the server.
+        </p>
+<p>
+          The scheduling engine generates candidate slots at 15-minute intervals,
+          excludes past times and overlapping breaks or active bookings, and rechecks
+          availability before saving a request. The focus was on connecting the
+          customer booking flow with practical administrative controls.
+        </p>
+<a class="project-link all-projects" href="../work.html">← All projects</a>
+</div>
+</main>
+<footer class="footer">
+<p>© 2026 Chandru S M</p>
+<p class="footer-note">Namakkal, Tamil Nadu · Full-Stack Developer</p>
+</footer>
+
+
+<script defer="" src="../script.js"></script>
+</body>
+</html>
