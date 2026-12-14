@@ -1,15 +1,29 @@
-# Verification report
+# Verification — client-focused portfolio review
 
-## Passed
+Source: uploaded `03 portfolio.zip`. Date: 14 December 2026.
 
-- All 12 HTML pages: normalized main content, original page title and footer text match the uploaded source. All 153 original anchor text/destination pairs match, in order. Two additional functional anchors provide skip-to-content and selected-work scrolling.
-- 190 relative local resource references resolve, with exact case-sensitive paths. No missing referenced files. All original PNG and MP4 media match the source archive's CRC-32 checksums.
-- `node --check script.js` passed; shared CSS parsed with PostCSS.
-- Chromium rendering: 72 page/viewport combinations (12 pages × 1920, 1440, 1024, 768, 390 and 320 px). All passed horizontal-overflow, one-H1, current-navigation and paused-video-controls checks after correcting a 320 px hero-panel sizing issue.
-- Keyboard navigation, mobile menu open/close, Escape and focus return, link-triggered closing, scroll anchor, skip link, no-JavaScript fallback, reduced-motion rendering, and standard-motion reveal passed.
-- Native H.264 playback and one-at-a-time pause behavior passed using an inline locally encoded sample from the original ClientFlow recording. FFprobe recognized all seven original MP4s and their durations.
-- The three homepage screenshot resources decreased from 1,865,028 bytes to 119,670 bytes (93.6% smaller); seven preview posters total 204,650 bytes. Original files are kept for content preservation; the browser uses the optimized resources for initial display.
+## Local checks
+- 12 HTML pages; every page has one main and H1; IDs unique.
+- All 242 local file and fragment references verified (includes image links, posters, scripts, styles, and video paths).
+- 72 Chromium layout tests (12 pages × 320, 390, 768, 1024, 1440 and 1920 pixels): no horizontal overflow, no failed embedded screenshot loads, and no JavaScript console errors during rendering.
+- Mobile navigation menu open and Escape dismiss tested. Email CTA verified to have a mailto destination and prefilled subject/body.
+- `node --check script.js` passed.
+- 14 authentic screenshots and seven posters created from the supplied original videos; images are WebP, and gallery images lazy-load.
+- All 14 original/optimized MP4 files passed ffprobe and a one-second FFmpeg decode sample; all seven optimized case-study videos advanced playback in Chromium using local media embedded as data URLs. The Work page retains the original muted, looped, independent autoplay attributes and no single-video pause handler.
+- Normal HTTP navigation was blocked by this environment. Layout rendering used locally embedded CSS, JS and images; media playback was tested independently. This is not an end-to-end deployed-site, physical-device, Safari or Firefox test.
 
-## Testing scope and limitations
+## External destinations
+All seven GitHub repository pages resolved to the expected repositories. The portfolio's GitHub links now use the standard repository browser URLs (without `.git`). Every Vercel hostname matches repository metadata or README. Direct opening of the seven Vercel deployments was blocked or unavailable to the web-checking tool, so uptime and backend flows were not confirmed.
 
-The environment blocks normal HTTP and file-URL browser navigation. Chromium was therefore used to render and interact with the actual local HTML, CSS, JavaScript and inline copies of screenshot/poster assets. Local links were separately resolved against the filesystem. Full browser navigation over HTTP, deployed third-party destinations, mail/phone handlers, full playback of each original recording, real mobile devices, Firefox/Safari, and formal WCAG conformance were not verified. Original URLs remain unchanged, including all 16 unique external HTTPS links. This static site has no build step. The original MP4s were not recompressed, so the full archive remains large and a hosting provider may impose file size limits.
+| Project | Repository | Live destination | Cross-check |
+|---|---|---|---|
+| SyncSpace | https://github.com/maurya0607/SyncSpace-Axlero | https://sync-space-axlero.vercel.app/ | Repository deployment section |
+| Forma-AI | https://github.com/chandrusm171-ux/Forma-AI | https://forma-ai-liart.vercel.app/ | Repository About |
+| LMS | https://github.com/chandrusm171-ux/Learning-Management-System---LMS | https://learning-management-system-lms-neon.vercel.app/ | Repository About |
+| Luma Studio | https://github.com/chandrusm171-ux/Appointment-Booking-System | https://appointment-booking-system-six-mu.vercel.app/ | README explicitly lists this URL; About lists a different five-alpha URL. Kept user's original README-backed URL pending browser confirmation. |
+| ClientFlow | https://github.com/chandrusm171-ux/Client-Flow | https://client-flow-red.vercel.app/ | README / About |
+| Ember & Olive | https://github.com/chandrusm171-ux/Ember-Olive-Restaurant- | https://ember-olive-restaurant-lake.vercel.app/ | README / About |
+| Attendance | https://github.com/chandrusm171-ux/Attendance-Management-System | https://attendance-management-system-black-five.vercel.app/login/ | Repository About confirms hostname; preserved original login route |
+
+## Content and remaining checks
+Internship and education dates/descriptions preserved exactly as supplied; no certificates or independent evidence provided, so accuracy cannot be independently authenticated. No client outcomes, testimonials or quantitative metrics added. ClientFlow and Ember & Olive frontend-demo limitations retained. The new How I Work section describes a proposed client workflow rather than claims of past engagements. Confirm the seven deployed demos and the prefilled email opens in your configured email client after copying files. Original Work-page videos remain large by design; simultaneous autoplay is bandwidth-intensive.

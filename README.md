@@ -1,30 +1,21 @@
-# Chandru S M — Portfolio
+# Chandru S M — Portfolio (client-focused review update)
 
-Redesigned static multipage portfolio. Existing page text, personal details, project descriptions, technology lists, experience, education, links and original media have been retained.
+Static HTML, CSS and JavaScript. No npm installation, API key or backend required.
 
 ## Run locally
+Open this folder in VS Code, right-click `index.html`, and select Open with Live Server. Alternatively, run `python -m http.server 5500` from this folder and visit `http://localhost:5500`.
 
-No dependencies, package installation, compilation, API keys or backend are required. Open `index.html` in a browser, or open this folder in VS Code and use Live Server. Alternatively, from this directory run:
+## Changes in this release
+- Business-focused homepage headline, supporting copy and project enquiry CTA.
+- Seven project case studies with Overview, The Problem, My Solution, Features, Technology, Development Process, Result and Links. Original technical descriptions and roles retained; development steps summarize the documented implementation rather than independently verified logs.
+- Two authentic screenshots per project, extracted from the supplied recordings; click a screenshot to open the full image. All seven missing video posters restored.
+- Seven optimized, silent MP4 walkthroughs (23–46 seconds) on individual case pages, with native playback controls. Longer recordings are linked separately when an excerpt is shown. Original videos remain intact and Work page autoplay remains independent, without any global pause handler.
+- How I Work section on About; original internships, dates, education and personal details retained.
+- Three core service offers and a separate real-time specialist capability.
+- Prefilled email enquiry CTA on Contact; no mail is sent automatically.
+- Consistent case-study numbering; corrected Ember & Olive Work-page technology tags to match its frontend-only implementation.
 
-```sh
-python -m http.server 5500
-```
+## Deploy
+Deploy this static folder as the root directory with no framework preset and no build command. When using an existing Git repository, copy the files from the update-only ZIP into its root and commit/push. Keep your existing `.git` folder; it is intentionally not distributed in the full ZIP. All original MP4s remain under `images/`. No file exceeds GitHub's 100 MB per-file limit.
 
-Open `http://localhost:5500` in your browser.
-
-## File structure
-
-- `index.html`, `work.html`, `about.html`, `services.html`, `contact.html` — main pages.
-- `projects/` — all seven original project case-study pages.
-- `styles.css` — shared responsive design system, component styling, and motion.
-- `script.js` — mobile navigation, viewport animations and video playback coordination.
-- `images/` — original screenshots and recordings plus optimized WebP screenshots and posters.
-- `VERIFICATION.md` — checks performed and remaining limitations.
-
-## Deployment
-
-This is a static site. Deploy the folder containing `index.html` with no build command. Keep `projects/` and `images/` alongside the main pages. The host must support serving MP4 files, ideally with byte-range requests and caching. Some original video files are larger than typical Git hosting or deployment limits. For Git-based deployment, compress the larger files or host them using video/object storage and update the corresponding source URLs. Original recordings are intentionally retained in this archive, unchanged.
-
-## Design decisions
-
-A warm light palette with forest-green accents, CSS-only decorative elements, native navigation links and native video controls. The portfolio no longer requires Google Fonts or GSAP from CDNs. Videos use lightweight posters and `preload="none"`, playing only when requested. The original text and anchor destinations have not been rewritten.
+Review project recordings and screenshots for any private or real customer information before public publication. Check the live deployments and backend functionality from your own browser after deployment. See VERIFICATION.md for scope and limits.
